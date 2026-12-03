@@ -31,7 +31,7 @@ title: Objectifs du projet
 
 | Fonction | Critère | Niveau attendu | Flexibilité |
 |---|---|---|---|
-| FP1 : trier les déchets | Taux de tri correct | ≥ 80 % sur 20 essais | F1 |
-| FP2 : informer le visiteur | Lisibilité du panneau | Lisible à 2 m | F2 |
-| FC1 : s'alimenter | Autonomie sur batterie | ≥ 4 h | F0 |
-| FC2 : s'intégrer au tapis | Largeur | ≤ 1 m | F0 |
+| FP1 : Jouer aux jeux vidéo | Le jeu se lance | 100% du temps le jeu se lance | F0 |
+| FP2 : Jouer a différent jeux | Choix de jeux | 3 jeux disponible | F2 |
+| FC1 : S'alimenter | brancher | ≥ ∞ h | F0 |
+| FC2 : Solidité | Robuste | Presque incassable | F0 |

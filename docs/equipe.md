@@ -19,8 +19,8 @@ title: Équipe et rôles
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Romain VANTALON | … | [@RomainVantalon](https://github.com/RomainVantalon) |
-| Samuel MOATTI | … | [@SamuelMOATTI](https://github.com/SamuelMOATTI) |
+| Romain VANTALON | 2eme année Unilasalle | [@RomainVantalon](https://github.com/RomainVantalon) |
+| Samuel MOATTI | 2eme année Unilasalle | [@SamuelMOATTI](https://github.com/SamuelMOATTI) |
 
 ## Rôles
 
@@ -35,11 +35,11 @@ title: Équipe et rôles
 
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| CAO | Samuel | Romain | Conception, impression, assemblage |
+| Électronique | Romain | Samuel | Schéma, câblage, PCB |
+| Logiciel / firmware | Samuel/Romain | Romain/Samuel | Code embarqué, tests logiciels |
+| Coordination documentation | Samuel | Romain | Cohérence du site, structure, relecture finale |
+| Coordination / planning | Dieu | Alban | Suivi des délais, animation des réunions |
 
 ## Fonctionnement
 
